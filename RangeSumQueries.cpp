@@ -10,10 +10,10 @@ int main() {
     vector<ll> arr(n + 1);
     vector<ll> prefix(n + 1, 0);
 
-    // for (int i = 1; i <= n; i++) {
-    //     cin >> arr[i];
-    //     prefix[i] = prefix[i - 1] + arr[i];
-    // }
+    for (int i = 1; i <= n; i++) {
+        cin >> arr[i];
+        prefix[i] = prefix[i - 1] + arr[i];
+    }
     
     
     // for (int i = 0; i < q; i++) {
