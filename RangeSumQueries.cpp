@@ -16,14 +16,14 @@ int main() {
     }
     
     
-    // for (int i = 0; i < q; i++) {
-    //     int a, b;
-    //     cin >> a >> b;
+    for (int i = 0; i < q; i++) {
+        int a, b;
+        cin >> a >> b;
         
-    //     ll sum = prefix[b] - prefix[a - 1];
+        ll sum = prefix[b] - prefix[a - 1];
 
-    //     cout << sum << "\n";
-    // }
+        cout << sum << "\n";
+    }
     
     return 0;
 }
