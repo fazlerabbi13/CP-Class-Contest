@@ -18,11 +18,11 @@ int main() {
         prefXorArray[i] = prefXorArray[i - 1] ^ arr[i];
     }
 
-    // while (q--) {
-    //     int l, r;
-    //     cin >> l >> r;
-    //     cout << (prefXorArray[r] ^ prefXorArray[l - 1]) << '\n';
-    // }
+    while (q--) {
+        int l, r;
+        cin >> l >> r;
+        cout << (prefXorArray[r] ^ prefXorArray[l - 1]) << '\n';
+    }
 
     return 0;
 }
